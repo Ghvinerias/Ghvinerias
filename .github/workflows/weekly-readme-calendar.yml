@@ -25,6 +25,13 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
+      - name: Sync with commit pushed by metrics
+        run: |
+          # The metrics action pushes the SVG to main itself, so this checkout
+          # is stale; without syncing, the later push is non-fast-forward.
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Update README calendar timestamp
         run: |
           today="$(date -u +%F)"
