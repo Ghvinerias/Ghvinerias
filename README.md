@@ -19,4 +19,4 @@ This calendar is refreshed automatically every week via GitHub Actions.
 
 ![Contribution calendar](./assets/contributions-calendar.svg)
 
-<!-- CALENDAR-LAST-UPDATED: 2026-12-01 -->
+<!-- CALENDAR-LAST-UPDATED: 2026-12-07 -->
